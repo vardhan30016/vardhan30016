@@ -29,10 +29,23 @@
 
 <div align="center">
 
+<!-- SECTION B1 — CURRENT FOCUS -->
+
+### 🚀 Currently Working On
+
+🔹 Building <b>GenAI + Agentic AI</b> applications with practical workflows<br>
+🔹 Developing <b>full-stack products</b> with scalable backend architecture<br>
+🔹 Improving <b>DSA and system design</b> for high-impact engineering roles
+
+</div>
+
+---
+
+<div align="center">
+
 <!-- SECTION C — TECH STACK -->
 
 <b>Languages</b><br>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
@@ -46,11 +59,9 @@
 
 <b>Java Full Stack</b><br>
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D"/>
 
 <b>Databases</b><br>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
@@ -69,7 +80,6 @@
 
 <b>Core CS</b><br>
 <img src="https://img.shields.io/badge/DBMS-007396?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Operating_Systems-512BD4?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Computer_Networks-9C27B0?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Data_Structures-0277BD?style=for-the-badge"/>
 
@@ -133,6 +143,20 @@
   <li>🖥️ <b>Python Full Stack</b> — Django & Flask Solutions</li>
   <li>☁️ <b>Cloud</b> — AWS-powered scalable projects</li>
 </ul>
+
+### ⭐ Featured Projects
+
+<ul>
+  <li>🤖 <a href="https://github.com/vardhan30016/ai-decision-copilot"><b>AI Decision Copilot</b></a> — AI system that analyzes datasets and suggests business decisions.</li>
+  <li>🏛️ <a href="https://github.com/vardhan30016/Citizen_Connect"><b>Citizen Connect</b></a> — Full-stack civic engagement platform focused on user-centric workflows.</li>
+  <li>🧪 <a href="https://github.com/vardhan30016/2400030016-FSAD-SKILL-END-EXAM"><b>FSAD Skill End Exam</b></a> — Applied full-stack project demonstrating end-to-end implementation skills.</li>
+  <li>⚙️ <a href="https://github.com/vardhan30016/FSDV-skill16"><b>FSDV Skill 16</b></a> — Java-focused implementation task with practical backend development patterns.</li>
+</ul>
+
+<b>Impact Snapshot</b><br>
+✅ Delivered projects across AI and full-stack domains with hands-on execution<br>
+✅ Applied scalable backend and cloud-first thinking in project implementations<br>
+✅ Continuously shipping and refining solutions through iterative development
 
 </div>
 
